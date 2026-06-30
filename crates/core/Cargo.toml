@@ -100,13 +100,13 @@ txtx-addon-kit = { workspace = true }
 txtx-addon-network-svm-types = { workspace = true }
 txtx-addon-network-svm = { workspace = true }
 opentelemetry = { version = "0.28", default-features = false, features = ["metrics"], optional = true }
-opentelemetry_sdk = { version = "0.28", default-features = false, features = ["rt-tokio", "metrics"], optional = true }
+opentelemetry_sdk = { version = "0.31", default-features = false, features = ["rt-tokio", "metrics"], optional = true }
 opentelemetry-prometheus = { version = "0.28", default-features = false, optional = true }
 prometheus = { version = "0.13", default-features = false, optional = true }
 axum = { version = "0.8", default-features = false, features = ["tokio", "http1"], optional = true }
 
 [dev-dependencies]
-ed25519-dalek = "1.0.1"
+ed25519-dalek = "2.2.0"
 test-case = { workspace = true }
 env_logger = "0.11"
 solana-ed25519-program = { workspace = true }
